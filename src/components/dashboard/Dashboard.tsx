@@ -34,6 +34,9 @@ const Dashboard = () => {
         rowData={employeesData.employees}
         columnDefs={employeeColumnDefs}
         quickFilterText={search}
+        pagination={true}
+        paginationPageSize={10}
+        paginationPageSizeSelector={[10, 20, 50]}
       />
     </div>
   );
