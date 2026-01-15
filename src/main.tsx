@@ -1,10 +1,13 @@
-import React from 'react'
-import { createRoot } from 'react-dom/client'
-import App from './App'
-import './styles/agGridTheme.css'
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { ModuleRegistry, AllCommunityModule } from 'ag-grid-community';
+import App from './App';
 
-createRoot(document.getElementById('root')!).render(
+// ✅ REQUIRED for AG Grid v35
+ModuleRegistry.registerModules([AllCommunityModule]);
+
+ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
-)
+);
