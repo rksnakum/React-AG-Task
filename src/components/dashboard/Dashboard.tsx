@@ -29,7 +29,7 @@ const Dashboard = () => {
         onClear={() => gridRef.current?.api.setFilterModel(null)}
       />
 
-      <DataGrid<Employee>
+      <DataGrid
         ref={gridRef}
         rowData={employeesData.employees}
         columnDefs={employeeColumnDefs}
